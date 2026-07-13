@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Link B7</title>
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@600&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-site-header>
+      <a class="site-brand" href="#inicio" aria-label="Link B7, volver al inicio">
+        <img class="site-brand__logo" src="assets/tern-logo-dark.png" alt="Tern" />
+       
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        title="Menú"
+        data-nav-toggle
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal" data-site-nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#rutina">Rutina</a>
+        <a href="#plegado">Detalles</a>
+        <a href="#precision">Precisión</a>
+        <a href="#technology">Tecnologías</a>
+        <a href="#accessories">Accesorios</a>
+      </nav>
+
+      <a class="site-header__cta" href="#rutina">Descubrila <span aria-hidden="true">→</span></a>
+    </header>
+
+    <main class="landing">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <img class="hero__image" src="assets/imagen-hero-panel.webp" alt="Bicicleta plegable Link B7 blanca" />
+        <div class="hero__content">
+          <p class="eyebrow">LINK B7</p>
+         
+          <h1 id="hero-title"><span>Una bicicleta que</span><span>cabe en tu vida</span></h1>
+          <p class="hero__copy">Diseñada para acompañar tu rutina,<br /><span>adaptándose a cada momento de tu día</span></p>
+          <span class="hero__rule" aria-hidden="true"></span>
+          <div class="hero__cta-echo">
+            <span class="hero__cta-ring" aria-hidden="true"></span>
+            <span class="hero__cta-ring" aria-hidden="true"></span>
+            <span class="hero__cta-ring" aria-hidden="true"></span>
+            <span class="hero__cta-ring" aria-hidden="true"></span>
+            <a class="button hero__cta" href="#rutina">
+              <span>DESCUBRILA</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="routine" id="rutina" aria-labelledby="daily-title">
+        <div class="routine__stage">
+          <div class="routine__media" aria-hidden="true">
+            <img
+              class="routine__video is-active"
+              data-routine-video
+              src="assets/routine-01.webp"
+              alt=""
+            />
+            <img
+              class="routine__video"
+              data-routine-video
+              src="assets/routine-02.webp"
+              alt=""
+            />
+            <img
+              class="routine__video"
+              data-routine-video
+              src="assets/routine-03.webp"
+              alt=""
+            />
+            <img
+              class="routine__video"
+              data-routine-video
+              src="assets/routine-04.webp"
+              alt=""
+            />
+            <div class="routine__shade"></div>
+          </div>
+
+          <h2 class="sr-only" id="daily-title">Rutina diaria con la Link B7</h2>
+
+          <div class="routine__copy">
+            <article class="routine-step is-active" data-routine-step>
+              <img class="routine-step__mobile-image" src="assets/routine-01.webp" alt="Persona preparando su bicicleta plegable afuera de casa" />
+              <p>EMPEZÁ TU DÍA</p>
+              <h3>Desplegá y salí</h3>
+              <p>Afuera de casa, la Link B7 pasa de compacta a lista para rodar.</p>
+            </article>
+            <article class="routine-step" data-routine-step>
+              <img class="routine-step__mobile-image" src="assets/routine-02.webp" alt="Persona subiendo al tren con su bicicleta plegada" />
+              <p>MOVETE LIVIANO</p>
+              <h3>Conectá cada tramo</h3>
+              <p>Pedaleá por la ciudad y llegá al tren sin cortar tu recorrido.</p>
+            </article>
+            <article class="routine-step" data-routine-step>
+              <img class="routine-step__mobile-image" src="assets/routine-03.webp" alt="Persona plegando su bicicleta antes de entrar a un edificio" />
+              <p>LLEGÁ SIN VUELTAS</p>
+              <h3>Plegá en segundos</h3>
+              <p>Antes de entrar al edificio, volvé a plegarla de forma rápida y simple.</p>
+            </article>
+            <article class="routine-step" data-routine-step>
+              <img class="routine-step__mobile-image" src="assets/routine-04.webp" alt="Persona guardando su bicicleta plegada junto al escritorio" />
+              <p>HACELA PARTE</p>
+              <h3>Guardala con vos</h3>
+              <p>Entrá a la oficina, dejala en un rincón y empezá tu jornada.</p>
+            </article>
+          </div>
+
+          <div class="routine__counter" aria-live="polite">
+            <span data-routine-current>01</span><small>/04</small>
+          </div>
+          <div class="routine__progress" aria-hidden="true">
+            <span data-routine-progress></span>
+          </div>
+        </div>
+        <div class="routine__track" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </div>
+      </section>
+
+      <section class="transition-banner" aria-labelledby="transition-banner-title">
+        <div class="transition-banner__content">
+          <h2 id="transition-banner-title">
+            <span>COMPACTA NO</span>
+            <span>SIGNIFICA MENOS</span>
+          </h2>
+          <p>Significa más formas de moverte.</p>
+        </div>
+      </section>
+
+      <section class="bike-explorer" id="plegado" aria-labelledby="explorer-title" data-bike-explorer>
+        <header class="section-heading bike-explorer__header">
+          <p class="section-heading__eyebrow">INGENIERÍA LINK B7</p>
+          <h2 class="section-heading__title" id="explorer-title">Explorá cada detalle</h2>
+          <p class="section-heading__lead">Cada parte de la Link B7 está pensada para plegarse, moverse y adaptarse a tu rutina.</p>
+        </header>
+
+        <div class="bike-explorer__canvas">
+          <figure class="bike-explorer__bike">
+            <img class="bike-view is-active" src="assets/bike-explorer-open-transparent.png" alt="Bicicleta plegable Link B7 azul vista de perfil" data-bike-view="profile" />
+            <img class="bike-view" src="assets/bike-explorer-three-quarter-transparent.png" alt="Bicicleta plegable Link B7 azul vista en tres cuartos" data-bike-view="three-quarter" aria-hidden="true" />
+            <img class="bike-view" src="assets/bike-explorer-folded-transparent.png" alt="Bicicleta Link B7 azul completamente plegada" data-bike-view="folded" aria-hidden="true" />
+ 
+            <button class="bike-hotspot" style="--x: 22%; --y: 76%;" type="button" data-explorer-hotspot="gears" aria-controls="detail-gears" aria-expanded="false" aria-label="Ver transmisión de 7 velocidades">
+              <span>1</span>
+            </button>
+            
+            <button class="bike-hotspot" style="--x: 49%; --y: 50%;" type="button" data-explorer-hotspot="hinge" aria-controls="detail-hinge" aria-expanded="false" aria-label="Ver bisagra del cuadro">
+              <span>2</span>
+            </button>
+          
+            <button class="bike-hotspot" style="--x: 69%; --y: 28%;" type="button" data-explorer-hotspot="handlepost" aria-controls="detail-handlepost" aria-expanded="false" aria-label="Ver poste del manubrio">
+              <span>3</span>
+            </button>
+          
+            <button class="bike-hotspot" style="--x: 80%; --y: 73%;" type="button" data-explorer-hotspot="wheels" aria-controls="detail-wheels" aria-expanded="false" aria-label="Ver ruedas de 20 pulgadas">
+              <span>4</span>
+            </button>
+            
+          </figure>
+
+          <div class="bike-perspectives" aria-label="Perspectiva de la bicicleta">
+            <button class="is-active" type="button" data-perspective="profile" aria-pressed="true">Perfil</button>
+            <button type="button" data-perspective="three-quarter" aria-pressed="false">3/4</button>
+            <button type="button" data-perspective="folded" aria-pressed="false">Plegada</button>
+          </div>
+
+          <div class="bike-explorer__details" aria-live="polite">
+           <article class="bike-detail" id="detail-gears" data-explorer-card="gears">
+              <span>01</span>
+              <h3>7 velocidades</h3>
+              <p>Se adapta a los cambios de ritmos y pendientes dentro de la gran ciudad</p>
+            </article> 
+            
+            <article class="bike-detail" id="detail-hinge" data-explorer-card="hinge">
+              <span>02</span>
+              <h3>Bisagra reforzada</h3>
+              <p>Permite plegar la bicicleta, manteniendo una estructura firme para el uso diario</p>
+            </article>
+
+            <article class="bike-detail" id="detail-handlepost" data-explorer-card="handlepost">
+              <span>03</span>
+              <h3>Ajuste preciso</h3>
+              <p>Encontrá una postura cómoda y mantené el control en cada recorrido urbano</p>
+            </article>
+
+            <article class="bike-detail" id="detail-wheels" data-explorer-card="wheels">
+              <span>04</span>
+              <h3>Ruedas 20”</h3>
+              <p>Rodado compacto, ágil y fácil de maniobrar para moverte mejor en tu rutina</p>
+            </article>
+
+            
+          </div>
+        </div>
+
+      </section>
+
+      <section class="urban-flow" id="precision" aria-labelledby="urban-flow-title">
+        <div class="urban-flow__story">
+          <div class="urban-flow__stage">
+            <div class="urban-flow__intro">
+              <p>HECHA PARA LA CIUDAD</p>
+              <h2>La ciudad se mueve rápido, tu bici también</h2>
+            </div>
+
+            <div class="urban-flow__media">
+              <video autoplay muted loop playsinline preload="metadata">
+                <source src="assets/urban-flow.mp4" type="video/mp4" />
+              </video>
+            </div>
+
+            <div class="urban-flow__details" aria-hidden="true" inert>
+              <div class="section-heading section-heading--light urban-flow__heading">
+                <p class="section-heading__eyebrow">Movilidad compacta</p>
+                <h2 class="section-heading__title" id="urban-flow-title">Precisión urbana</h2>
+                <p class="section-heading__lead">La Link B7 combina plegado rápido, peso liviano y rodado compacto para acompañar tu rutina sin ocupar espacio de más.</p>
+              </div>
+
+              <div class="urban-flow__metrics" aria-label="Características principales">
+                <article class="urban-flow__metric">
+                  <div class="urban-flow__icon">
+                    <img class="urban-flow__icon-img urban-flow__icon-img--timer" src="assets/icon-timer.png" alt="" />
+                  </div>
+                  <strong>8 segundos</strong>
+                </article>
+                <article class="urban-flow__metric">
+                  <div class="urban-flow__icon">
+                    <img class="urban-flow__icon-img urban-flow__icon-img--weight" src="assets/icon-weight.png" alt="" />
+                  </div>
+                  <strong>11,8 kg</strong>
+                </article>
+                <article class="urban-flow__metric">
+                  <div class="urban-flow__icon">
+                    <img class="urban-flow__icon-img urban-flow__icon-img--lock" src="assets/icon-lock.png" alt="" />
+                  </div>
+                  <strong>Cierre seguro</strong>
+                </article>
+              </div>
+
+              <div class="urban-flow__copy">
+                <a class="button urban-flow__detail-arrow" href="#technology">
+                  <span>Explora sus tecnologías</span>
+                  <span aria-hidden="true">↓</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="technology" id="technology" aria-labelledby="technology-title">
+        <header class="section-heading technology__header">
+          <p class="section-heading__eyebrow">TECNOLOGÍA LINK B7</p>
+          <h2 class="section-heading__title" id="technology-title">Con tecnologías únicas</h2>
+          <p class="section-heading__lead">Sistemas pensados para que cada pliegue sea firme, rápido y simple.</p>
+        </header>
+        <div class="tech-grid">
+          <article class="glass-card glass-card--frame" data-tech-card>
+            <div class="glass-card__flipper">
+              <div class="glass-card__face glass-card__front" aria-hidden="false">
+                <p>FBL 2 FRAME POINT</p>
+                <h3>Plegado seguro y robusto</h3>
+                <button class="glass-card__action" type="button" data-card-toggle aria-expanded="false">
+                  Conocé más <span aria-hidden="true">→</span>
+                </button>
+              </div>
+              <div class="glass-card__face glass-card__back" aria-hidden="true" inert>
+                <img class="glass-card__image" src="assets/tech-frame-joint.webp" alt="Detalle de la bisagra reforzada del cuadro" />
+                <div class="glass-card__back-content">
+                  <h3>Unión firme en cada viaje</h3>
+                  <p class="glass-card__detail">Su bisagra reforzada distribuye mejor las cargas y mantiene el cuadro alineado para un plegado sólido y seguro en cada uso que le des.</p>
+                </div>
+                <button class="glass-card__action" type="button" data-card-toggle aria-expanded="false">
+                  Volver <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="glass-card glass-card--qlock" data-tech-card>
+            <div class="glass-card__flipper">
+              <div class="glass-card__face glass-card__front" aria-hidden="false">
+                <p>Q-LOCK</p>
+                <h3>Bloqueo del manubrio</h3>
+                <button class="glass-card__action" type="button" data-card-toggle aria-expanded="false">
+                  Conocé más <span aria-hidden="true">→</span>
+                </button>
+              </div>
+              <div class="glass-card__face glass-card__back" aria-hidden="true" inert>
+                <img class="glass-card__image" src="assets/tech-q-lock.webp" alt="Detalle del sistema Q-Lock del manubrio" />
+                <div class="glass-card__back-content">
+                  <h3>Ajuste rápido y preciso</h3>
+                  <p class="glass-card__detail">El cierre permite fijar la columna del manubrio con un movimiento simple, sin herramientas y con una sujeción confiable en todo momento del viaje.</p>
+                </div>
+                <button class="glass-card__action" type="button" data-card-toggle aria-expanded="false">
+                  Volver <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="glass-card glass-card--magnetix" data-tech-card>
+            <div class="glass-card__flipper">
+              <div class="glass-card__face glass-card__front" aria-hidden="false">
+                <p>MAGNETIX 2.0</p>
+                <h3>Bicicleta siempre compacta</h3>
+                <button class="glass-card__action" type="button" data-card-toggle aria-expanded="false">
+                  Conocé más <span aria-hidden="true">→</span>
+                </button>
+              </div>
+              <div class="glass-card__face glass-card__back" aria-hidden="true" inert>
+                <img class="glass-card__image" src="assets/tech-magnetix.webp" alt="Detalle del sistema Magnetix 2.0" />
+                <div class="glass-card__back-content">
+                  <h3>Todo en su lugar</h3>
+                  <p class="glass-card__detail">Un sistema magnético mantiene ambas partes unidas cuando la bici está plegada para transportarla y guardarla con facilidad después de cada trayecto.</p>
+                </div>
+                <button class="glass-card__action" type="button" data-card-toggle aria-expanded="false">
+                  Volver <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="accessories" id="accessories" aria-labelledby="accessories-title">
+        <header class="section-heading section-heading--light accessories__header">
+          <p class="section-heading__eyebrow">ACCESORIOS COMPATIBLES</p>
+          <h2 class="section-heading__title" id="accessories-title">Equipá tu Link B7</h2>
+          <p class="section-heading__lead">Más carga, más protección, más comodidad o más practicidad para guardarla.</p>
+        </header>
+
+        <div class="accessories-carousel" data-accessories-carousel data-initial-index="1">
+          <button class="carousel-arrow carousel-arrow--prev" type="button" title="Accesorio anterior" aria-label="Mostrar accesorio anterior" data-carousel-prev>
+            <span aria-hidden="true">←</span>
+          </button>
+
+          <div class="accessories-carousel__viewport" tabindex="0" aria-label="Carrusel de accesorios compatibles" data-carousel-viewport>
+            <div class="accessories-carousel__track">
+              <article class="accessory-card" data-carousel-card>
+                <div class="accessory-image">
+                  <img class="is-large" src="assets/accessory-ridepocket.webp" alt="RidePocket instalado en el manubrio de una bicicleta" />
+                </div>
+                <div class="accessory-card__content">
+                  <p>ORGANIZACIÓN</p>
+                  <h3>RidePocket</h3>
+                  <span>Tus objetos esenciales siempre al alcance.</span>
+                </div>
+              </article>
+
+              <article class="accessory-card is-active" data-carousel-card>
+                <div class="accessory-image">
+                  <img class="is-extra-large" src="assets/accessory-stow-bag.webp" alt="Stow Bag para guardar y transportar la bicicleta" />
+                </div>
+                <div class="accessory-card__content">
+                  <p>PROTECCIÓN</p>
+                  <h3>Stow Bag</h3>
+                  <span>Guardá y transportá tu Link B7 con comodidad.</span>
+                </div>
+              </article>
+
+              <article class="accessory-card" data-carousel-card>
+                <div class="accessory-image">
+                  <img class="is-large" src="assets/accessory-cargo-rack.webp" alt="Cargo Rack instalado sobre la rueda trasera" />
+                </div>
+                <div class="accessory-card__content">
+                  <p>CARGA TRASERA</p>
+                  <h3>Cargo Rack</h3>
+                  <span>Más capacidad para todo lo que llevás.</span>
+                </div>
+              </article>
+
+              <article class="accessory-card" data-carousel-card>
+                <div class="accessory-image">
+                  <img class="is-extra-large" src="assets/accessory-bottle-cage.webp" alt="Tern Bossless Bottle Cage sujeto al poste del asiento" />
+                </div>
+                <div class="accessory-card__content">
+                  <p>HIDRATACIÓN</p>
+                  <h3>Tern Bossless Bottle Cage</h3>
+                  <span>Tu botella firme y accesible en cada trayecto.</span>
+                </div>
+              </article>
+
+              <article class="accessory-card" data-carousel-card>
+                <div class="accessory-image">
+                  <img class="is-large" src="assets/accessory-kontti-basket.webp" alt="Kontti Basket instalado en una bicicleta plegable" />
+                </div>
+                <div class="accessory-card__content">
+                  <p>CARGA DIARIA</p>
+                  <h3>Kontti Basket</h3>
+                  <span>Espacio abierto y práctico para el uso cotidiano.</span>
+                </div>
+              </article>
+
+              <article class="accessory-card" data-carousel-card>
+                <div class="accessory-image">
+                  <img class="is-extra-large" src="assets/accessory-luggage-truss.webp" alt="Luggage Truss instalado en el frente de una bicicleta Tern" />
+                </div>
+                <div class="accessory-card__content">
+                  <p>MONTAJE FRONTAL</p>
+                  <h3>Luggage Truss</h3>
+                  <span>Una base firme para sumar equipaje adelante.</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button class="carousel-arrow carousel-arrow--next" type="button" title="Accesorio siguiente" aria-label="Mostrar accesorio siguiente" data-carousel-next>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__main">
+        <div class="site-footer__brand">
+          <a class="site-brand site-brand--footer" href="#inicio">
+            <img class="site-brand__logo" src="assets/tern-logo-dark.png" alt="Tern" />
+          
+          </a>
+          <p>Una bicicleta compacta, inteligente y diseñada para acompañar tu rutina.</p>
+        </div>
+
+        <nav class="site-footer__nav" aria-label="Navegación del pie de página">
+          <p>Explorar</p>
+          <a href="#rutina">Tu rutina</a>
+          <a href="#plegado">Detalles</a>
+          <a href="#precision">Precisión urbana</a>
+          <a href="#technology">Tecnologías</a>
+          <a href="#accessories">Accesorios</a>
+          <a href="#plegado">Especificaciones</a>
+        </nav>
+
+        <div class="site-footer__closing">
+          <p>Lista para moverse con vos.</p>
+          <a class="button" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>LINK B7</span>
+        <span>Landing page diseñada por Valentina Roach.</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
